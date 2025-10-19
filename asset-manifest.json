@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/calorie-tracker/static/css/main.2d005718.css",
+    "main.js": "/calorie-tracker/static/js/main.879b250c.js",
+    "static/js/453.1d6a1e7e.chunk.js": "/calorie-tracker/static/js/453.1d6a1e7e.chunk.js",
+    "index.html": "/calorie-tracker/index.html",
+    "main.2d005718.css.map": "/calorie-tracker/static/css/main.2d005718.css.map",
+    "main.879b250c.js.map": "/calorie-tracker/static/js/main.879b250c.js.map",
+    "453.1d6a1e7e.chunk.js.map": "/calorie-tracker/static/js/453.1d6a1e7e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2d005718.css",
+    "static/js/main.879b250c.js"
+  ]
+}
